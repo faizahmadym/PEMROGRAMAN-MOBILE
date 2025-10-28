@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "969509210507",
+    "project_id": "faizahmadym-b02ef",
+    "storage_bucket": "faizahmadym-b02ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969509210507:android:e966caf76f02ffa61f878e",
+        "android_client_info": {
+          "package_name": "com.example.gtk_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3DVwP8TxNYkiNZ5KKAYJeR9tsT_ihBE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969509210507:android:b0ce0b87ff8f5cb51f878e",
+        "android_client_info": {
+          "package_name": "com.example.prak4_faizahmadym"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3DVwP8TxNYkiNZ5KKAYJeR9tsT_ihBE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969509210507:android:36215b8cffc8726a1f878e",
+        "android_client_info": {
+          "package_name": "com.example.tugas_praktikum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3DVwP8TxNYkiNZ5KKAYJeR9tsT_ihBE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
