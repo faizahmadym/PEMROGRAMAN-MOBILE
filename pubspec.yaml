@@ -1,0 +1,30 @@
+name: prak7
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Cupertino Icons
+  cupertino_icons: ^1.0.8
+
+  # --- Tambahan Dependensi ---
+  http: ^1.2.0            # Untuk request ke Server
+  flutter_map: ^7.0.0     # Widget Peta
+  latlong2: ^0.9.1        # Koordinat
+  geolocator: ^13.0.0     # GPS Sensor
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
