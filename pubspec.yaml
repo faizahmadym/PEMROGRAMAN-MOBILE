@@ -1,0 +1,31 @@
+name: flutter_application_1
+description: "Aplikasi Inventaris Barang UMKM dengan QR Scanner"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # Library database yang mendukung CHROME & MOBILE
+  shared_preferences: ^2.2.2 
+  
+  # Library QR Scanner (Mendukung Web & Mobile)
+  mobile_scanner: ^3.5.2
+  
+  # Library format mata uang (Rp)
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
